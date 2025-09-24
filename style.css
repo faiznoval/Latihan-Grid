@@ -1,0 +1,68 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2rem;
+    gap: 2rem;
+}
+
+.container {
+    width: 90%;
+    background-color: rgb(198, 223, 249);
+
+    display: grid;
+    grid-template: repeat(4,100px) / repeat(2,minmax(200px,1fr));
+    grid-auto-rows: 100px;
+    grid-auto-columns: 1fr;
+   
+}
+
+.header,.aside,.nav,.main,.footer {   /*masih bisa di persingka lagi*/
+    display: grid;
+    text-transform: uppercase;
+    place-content: center;
+    font-size: 2rem;
+}
+
+.header {
+    background-color: rgb(255,190,255);
+    color: purple;
+    border: 2px solid purple;
+    grid-area: 1 / 1 / 2 / 3; 
+}
+
+.aside {
+    background-color: rgb(145, 182, 255);
+    color: blue;
+    border: 2px solid blue;
+    grid-area: 2 / 1 / 3 / 2;
+}
+
+.nav {
+    background-color: rgb(255, 171, 171);
+    color: red;
+    border: 2px solid red;
+    grid-area: 3 / 1 / 4 / 2;
+}
+
+.main {
+    background-color: rgb(255, 255, 183);
+    color: yellow;
+    border: 2px solid yellow;
+    grid-area: 2 / 2 / 4 / 3;
+}
+
+.footer {
+    background-color: rgb(115, 235, 115);
+    color: green;
+    border: 2px solid green;
+    grid-area: 4 / 1 / 5 / 3;
+}
