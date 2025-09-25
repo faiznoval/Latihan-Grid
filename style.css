@@ -22,6 +22,7 @@ body {
     grid-template: repeat(4,100px) / repeat(2,minmax(200px,1fr));
     grid-auto-rows: 100px;
     grid-auto-columns: 1fr;
+    font-family: Arial, Helvetica, sans-serif;
    
 }
 
@@ -36,7 +37,7 @@ body {
     background-color: rgb(255,190,255);
     color: purple;
     border: 2px solid purple;
-    grid-area: 1 / 1 / 2 / 3;  /* Menggunakan grid-area supaya lebih singkat daripada menggunakan grid-template-area */
+    grid-area: 1 / 1 / 2 / 3;  /* Menggunakan grid-area karena lebih singkat daripada menggunakan grid-template-area */
 }
 
 .aside {
